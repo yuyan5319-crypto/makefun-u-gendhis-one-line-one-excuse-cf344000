@@ -1,5 +1,10 @@
 # One Line, One Excuse
 
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/yuyan5319-crypto/makefun-u-gendhis-one-line-one-excuse-cf344000/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/yuyan5319-crypto/makefun-u-gendhis-one-line-one-excuse-cf344000/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+
+
 A make.fun bounty entry: one funny sentence excusing yet another delay
 of a game studio's biggest game.
 
